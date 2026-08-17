@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "559484769019",
+    "project_id": "shivapoonacatering",
+    "storage_bucket": "shivapoonacatering.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:559484769019:android:8812964f76e9ce98c7165e",
+        "android_client_info": {
+          "package_name": "com.example.shivapoona"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDvlPuBf5_YlTGvEV8xFMKV-xAOUdbyyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
